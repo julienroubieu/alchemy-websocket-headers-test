@@ -1,7 +1,7 @@
 /// <reference types="@types/node" />
 
 import alchemy from "alchemy";
-import { R2Bucket, Worker } from "alchemy/cloudflare";
+import { Worker } from "alchemy/cloudflare";
 
 const app = await alchemy("websocket-headers-test");
 
